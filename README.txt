@@ -19,3 +19,6 @@ IMPORTANT:
 This is a front-end storefront preview. Product checkout, secure file delivery, real newsletter signup,
 privacy/terms/refund pages, and custom domain setup still need to be connected. The product cards
 currently say Coming soon / Future release and do not take payments.
+
+IMPORTANT PRODUCT UPDATE:
+The homepage now uses the supplied real cover image for The Business Opportunity Playbook and removes the invented placeholder products. The product page describes the book and notes that checkout details will be added after release setup. Keep business-opportunity-playbook-cover.webp in the same repository folder as index.html.
