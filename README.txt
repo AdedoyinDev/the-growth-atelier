@@ -1,1 +1,15 @@
-THE GROWTH ATELIER MULTI-PAGE WEBSITE UPDATE\n\nUpload and replace the existing index.html, style.css, script.js, README.txt, and business-opportunity-playbook-cover.webp in the repository root. Also upload the new pages: shop.html, business-opportunity-playbook.html, collections.html, about.html, journal.html, and contact.html. Keep all files together in the root.\n\nThe pages have working navigation between page files. Checkout, email newsletter service, and official contact email are intentionally not simulated; those require real service details before launch.\n
+THE GROWTH ATELIER WEBSITE — MAILERLITE INTEGRATION
+
+This package includes the multi-page website and MailerLite newsletter embed.
+
+MailerLite's universal loader has been added to the HTML pages.
+The homepage newsletter section uses the embedded form ID zDssUU.
+
+To publish:
+1. Extract this ZIP.
+2. Upload the files inside it to the root of the existing the-growth-atelier GitHub repository.
+3. Replace existing files when prompted and commit changes.
+4. Wait for GitHub Pages to deploy, then test the homepage newsletter form on mobile and desktop.
+
+The newsletter form is served by MailerLite, so form appearance and behavior may be controlled partly in the MailerLite dashboard.
+Checkout links point to the Selar product link configured in this site.
