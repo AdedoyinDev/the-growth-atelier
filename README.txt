@@ -13,3 +13,9 @@ To publish:
 
 The newsletter form is served by MailerLite, so form appearance and behavior may be controlled partly in the MailerLite dashboard.
 Checkout links point to the Selar product link configured in this site.
+
+
+MOBILE NEWSLETTER UPDATE
+This package includes responsive layout safeguards for the embedded MailerLite form and newsletter section.
+After publishing, test the signup form on a phone. CAPTCHA may be rendered by MailerLite/Google and can
+still require adjustments in the MailerLite form editor if its own widget exceeds the available width.
