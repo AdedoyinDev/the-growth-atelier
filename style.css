@@ -24,32 +24,3 @@
 .about-reading{max-width:720px;margin-top:30px;font-size:17px;color:#5f6571;line-height:1.9}
 .contact-panel{max-width:600px;margin-top:40px;padding:35px;background:#fff;border:1px solid #e8e0d4}
 @media(max-width:700px){.shop-feature{grid-template-columns:1fr}.shop-feature .actual-cover{max-width:320px;margin:20px auto}.shop-feature .product-info{padding:20px}}
-
-
-/* Mobile newsletter and embedded MailerLite form repair */
-html, body { width: 100%; max-width: 100%; overflow-x: clip; }
-.newsletter { min-width: 0; }
-.newsletter-inner { width: 100%; max-width: 760px; margin: 0 auto; min-width: 0; }
-.newsletter h2 { overflow-wrap: normal; word-break: normal; }
-.ml-embedded { width: 100%; max-width: 100%; min-width: 0; margin: 28px auto 0; }
-.ml-embedded form, .ml-embedded .ml-form-embedWrapper,
-.ml-embedded .ml-form-embedBody, .ml-embedded .ml-form-embedContent {
-  width: 100% !important; max-width: 100% !important; min-width: 0 !important;
-}
-.ml-embedded input, .ml-embedded button, .ml-embedded select {
-  max-width: 100% !important; box-sizing: border-box !important;
-}
-.ml-embedded .ml-form-embedSubmit { width: 100%; }
-.ml-embedded .g-recaptcha, .ml-embedded .recaptcha,
-.ml-embedded [data-sitekey] { max-width: 100%; }
-@media (max-width: 700px) {
-  .newsletter { padding: 48px 5% 56px; }
-  .newsletter-inner { text-align: left; }
-  .newsletter h2 { font-size: clamp(34px, 9vw, 44px); line-height: 1.13; letter-spacing: -0.8px; }
-  .newsletter-inner > p:not(.eyebrow) { font-size: 15px; line-height: 1.65; }
-  .newsletter .eyebrow { font-size: 9px; letter-spacing: 1.5px; }
-  .ml-embedded { margin-top: 22px; }
-  .ml-embedded .ml-form-embedSubmit button,
-  .ml-embedded button[type="submit"] { width: 100% !important; }
-  .newsletter small { display: block; font-size: 11px; line-height: 1.6; margin-top: 18px; }
-}

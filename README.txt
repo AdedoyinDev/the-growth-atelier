@@ -15,7 +15,8 @@ The newsletter form is served by MailerLite, so form appearance and behavior may
 Checkout links point to the Selar product link configured in this site.
 
 
-MOBILE NEWSLETTER UPDATE
-This package includes responsive layout safeguards for the embedded MailerLite form and newsletter section.
-After publishing, test the signup form on a phone. CAPTCHA may be rendered by MailerLite/Google and can
-still require adjustments in the MailerLite form editor if its own widget exceeds the available width.
+COLLECTION NAVIGATION FIX
+Dedicated pages tools-templates.html and growth-learning.html are included.
+Homepage and collections overview now link to these pages instead of the playbook or
+shop query links that may not filter. Upload all package files to the repository root,
+replace existing files, and commit. GitHub Pages deploys after the commit completes.
